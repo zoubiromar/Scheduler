@@ -9,6 +9,7 @@ on:
       - "**/*.md"
       - "docs/**"
       - "prototype/**"
+      - "forge/**"
   workflow_dispatch:
 
 permissions:
